@@ -1,0 +1,18 @@
+{
+  "candidateId": "597188fe-54de-405d-a120-5b0dc973c768",
+  "projectId": "4f7ecd74-ae3a-49c8-9799-04e5b66d3e08",
+  "runId": "140baf3a-ae9f-49eb-932b-27f856d911b0",
+  "conversationId": "771f24a7-4b2e-4b67-870d-eda703f7bcb9",
+  "provenance": {
+    "summary": "Detected from https://github.com/nexu-io/open-design/blob/main/skills/impeccable-design-polish/SKILL.md after a successful run.",
+    "detectedAt": 1787921021759
+  },
+  "sourceRefs": [
+    {
+      "kind": "url",
+      "value": "https://github.com/nexu-io/open-design/blob/main/skills/impeccable-design-polish/SKILL.md",
+      "label": "https://github.com/nexu-io/open-design/blob/main/skills/impeccable-design-polish/SKILL.md",
+      "reason": "Referenced repository or plugin-like URL."
+    }
+  ]
+}
